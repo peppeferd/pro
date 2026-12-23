@@ -56,11 +56,10 @@ const Home = () => {
             data-aos="zoom-in-up"
             className={`${firstFont.className} md:text-3xl text-xl font-bold text-center my-auto text-black bg-amber-200 border-2 border-black rounded-lg p-4 m-4`}
           >
-            Qui troverai una selezione dei miei lavori più significativi, che
-            dimostrano la mia capacità di affrontare sfide complesse e di
-            fornire risultati di alta qualità. Spero che il mio portfolio ti dia
-            un'idea chiara delle mie competenze e della mia passione per lo
-            sviluppo web.
+            Sei arrivato nel mio portfolio! In questo spazio potrai scoprire i
+            miei lavori, le mie competenze e la mia esperienza nel campo del
+            design e dello sviluppo web. Spero che tu possa trovare ispirazione
+            e apprezzare il mio lavoro!
           </div>
           <div
             data-aos="zoom-in-down"
