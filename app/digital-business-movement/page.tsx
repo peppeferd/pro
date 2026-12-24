@@ -48,13 +48,11 @@ const DigitalBusinessMovement = () => {
           data-aos="zoom-in-up"
           className={`${fifthFont.className} md:text-3xl text-xl font-bold text-center my-auto text-black bg-amber-200 border-2 border-black rounded-lg p-4 m-4 mb-24 mt-24`}
         >
-          Ho svolto diversi progetti, sia personali che professionali, che mi
-          hanno permesso di acquisire competenze in vari ambiti dello sviluppo
-          web. Questi progetti spaziano dalla creazione di siti web statici e
-          dinamici, all'implementazione di funzionalità interattive, fino alla
-          gestione di database e all'integrazione di API esterne. Ogni progetto
-          ha rappresentato una sfida unica, che mi ha permesso di crescere come
-          sviluppatore e di affinare le mie capacità tecniche e creative.
+          Voglio parlarti di Digital Business Movement, il progetto che sta
+          rivoluzionando il mondo del business digitale. Se sei interessato a
+          scoprire come puoi far parte di questa incredibile opportunità, non
+          esitare a contattarmi. Insieme possiamo esplorare le possibilità e
+          costruire un futuro di successo nel mondo digitale.
         </div>
         <div className="flex flex-col gap-4">
           <div

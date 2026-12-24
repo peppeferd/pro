@@ -35,7 +35,7 @@ const Home = () => {
       </div>
       <div>
         <div
-          data-aos="fade-down"
+          data-aos="zoom-in-up"
           className={`${firstFont.className} md:text-6xl text-4xl font-bold text-center text-black bg-amber-200 border-2 border-black rounded-lg md:p-4 md:m-4 md:w-fit md:mx-auto p-4 m-4`}
         >
           Benvenuto o benvenuta!
@@ -43,7 +43,7 @@ const Home = () => {
 
         <div className="md:grid md:grid-cols-3 md:gap-4 md:mt-12 py-12 flex flex-col gap-4">
           <div
-            data-aos="zoom-in-down"
+            data-aos="zoom-in-right"
             className={`${firstFont.className} md:text-3xl text-xl font-bold text-center my-auto text-black bg-amber-200 border-2 border-black rounded-lg p-4 m-4`}
           >
             <img
@@ -53,7 +53,7 @@ const Home = () => {
             />
           </div>
           <div
-            data-aos="zoom-in-up"
+            data-aos="zoom-out-up"
             className={`${firstFont.className} md:text-3xl text-xl font-bold text-center my-auto text-black bg-amber-200 border-2 border-black rounded-lg p-4 m-4`}
           >
             Sei arrivato nel mio portfolio! In questo spazio potrai scoprire i
@@ -62,7 +62,7 @@ const Home = () => {
             e apprezzare il mio lavoro!
           </div>
           <div
-            data-aos="zoom-in-down"
+            data-aos="zoom-in-left"
             className={`${firstFont.className} md:text-3xl text-xl font-bold text-center my-auto text-black bg-amber-200 border-2 border-black rounded-lg p-4 m-4`}
           >
             <img
