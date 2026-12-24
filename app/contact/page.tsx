@@ -78,7 +78,10 @@ export default function Home() {
           className="grid grid-cols-1 w-full max-w-md bg-radial-[at_50%_75%] from-sky-200 via-blue-400 to-indigo-900 to-90% p-6 rounded-lg shadow-md"
         >
           <div className="flex flex-col items-baseline mx-auto gap-4">
-            <h1 className="w-fit mx-auto text-center text-sm font-bold mb-1 border-2 border-black p-1 rounded-md bg-amber-100 hover:bg-blue-500 transition-colors duration-300">
+            <h1
+              data-aos="fade-down"
+              className="w-fit mx-auto text-center text-sm font-bold mb-1 border-2 border-black p-1 rounded-md bg-amber-100 hover:bg-blue-500 transition-colors duration-300"
+            >
               Oggetto del messaggio
             </h1>
             <input
@@ -93,7 +96,10 @@ export default function Home() {
           <br />
           <br />
           <div className="flex flex-col gap-4">
-            <h1 className="w-fit mx-auto text-center text-sm font-bold mb-1 border-2 border-black p-1 rounded-md bg-amber-100 hover:bg-blue-500 transition-colors duration-300">
+            <h1
+              data-aos="fade-up"
+              className="w-fit mx-auto text-center text-sm font-bold mb-1 border-2 border-black p-1 rounded-md bg-amber-100 hover:bg-blue-500 transition-colors duration-300"
+            >
               Messaggio
             </h1>
             <textarea
